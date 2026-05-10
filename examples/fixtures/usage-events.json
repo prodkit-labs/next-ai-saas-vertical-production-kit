@@ -1,0 +1,10 @@
+[
+  {"clientId": "orbit-studio", "kind": "brief_created", "count": 22},
+  {"clientId": "orbit-studio", "kind": "model_units", "count": 384},
+  {"clientId": "orbit-studio", "kind": "approval_requested", "count": 9},
+  {"clientId": "orbit-studio", "kind": "seat_active", "count": 5},
+  {"clientId": "northstar-brand", "kind": "brief_created", "count": 8},
+  {"clientId": "northstar-brand", "kind": "model_units", "count": 126},
+  {"clientId": "northstar-brand", "kind": "approval_requested", "count": 4},
+  {"clientId": "northstar-brand", "kind": "seat_active", "count": 2}
+]

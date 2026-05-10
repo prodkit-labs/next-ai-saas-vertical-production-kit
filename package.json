@@ -1,0 +1,28 @@
+{
+  "name": "next-ai-saas-vertical-production-kit",
+  "version": "0.1.0",
+  "description": "Local-first agency client portal preset with brief intake, model adapter, usage, approval, and audit fixtures.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "src",
+    "examples",
+    "production",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/local-only-demo/demo.mjs",
+    "report": "node scripts/generate-report.mjs",
+    "boundary": "node scripts/scan-public-boundary.mjs",
+    "validate": "npm test && npm run demo && npm run report && npm run boundary && npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

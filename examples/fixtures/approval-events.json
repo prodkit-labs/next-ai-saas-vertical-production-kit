@@ -1,0 +1,26 @@
+[
+  {
+    "approvalId": "approval-001",
+    "clientId": "orbit-studio",
+    "briefId": "brief-1001",
+    "state": "generated",
+    "required": true,
+    "reason": "creative brief requires review before delivery"
+  },
+  {
+    "approvalId": "approval-002",
+    "clientId": "orbit-studio",
+    "briefId": "brief-1002",
+    "state": "approved",
+    "required": true,
+    "reason": "technical brief reviewed by project lead"
+  },
+  {
+    "approvalId": "approval-003",
+    "clientId": "northstar-brand",
+    "briefId": "brief-2001",
+    "state": "blocked",
+    "required": true,
+    "reason": "estimated units exceed starter review threshold"
+  }
+]

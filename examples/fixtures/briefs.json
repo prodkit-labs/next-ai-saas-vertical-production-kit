@@ -1,0 +1,26 @@
+[
+  {
+    "briefId": "brief-1001",
+    "clientId": "orbit-studio",
+    "projectId": "project-101",
+    "title": "Homepage creative direction",
+    "body": "We need a creative direction for the homepage with stronger positioning and visual concepts.",
+    "createdAt": "2026-05-10T08:00:00Z"
+  },
+  {
+    "briefId": "brief-1002",
+    "clientId": "orbit-studio",
+    "projectId": "project-102",
+    "title": "Analytics implementation plan",
+    "body": "Please define a technical plan for analytics events and dashboard handoff.",
+    "createdAt": "2026-05-10T09:00:00Z"
+  },
+  {
+    "briefId": "brief-2001",
+    "clientId": "northstar-brand",
+    "projectId": "project-201",
+    "title": "Quarterly messaging strategy",
+    "body": "We need a strategy brief for product messaging and campaign priorities.",
+    "createdAt": "2026-05-10T10:00:00Z"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "generatedBy": "scripts/generate-report.mjs",
+  "clients": [
+    {
+      "clientId": "orbit-studio",
+      "projects": 2,
+      "briefs": 2,
+      "modelUnitsUsed": 384,
+      "modelUnitsRemaining": 816
+    },
+    {
+      "clientId": "northstar-brand",
+      "projects": 1,
+      "briefs": 1,
+      "modelUnitsUsed": 126,
+      "modelUnitsRemaining": 194
+    }
+  ]
+}

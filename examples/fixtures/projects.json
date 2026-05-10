@@ -1,0 +1,20 @@
+[
+  {
+    "projectId": "project-101",
+    "clientId": "orbit-studio",
+    "name": "Website refresh",
+    "status": "active"
+  },
+  {
+    "projectId": "project-102",
+    "clientId": "orbit-studio",
+    "name": "Launch content system",
+    "status": "review"
+  },
+  {
+    "projectId": "project-201",
+    "clientId": "northstar-brand",
+    "name": "Product page sprint",
+    "status": "active"
+  }
+]

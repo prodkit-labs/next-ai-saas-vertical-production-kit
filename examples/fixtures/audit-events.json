@@ -1,0 +1,29 @@
+[
+  {
+    "eventId": "audit-001",
+    "clientId": "orbit-studio",
+    "actor": "system",
+    "action": "brief_intake_generated",
+    "target": "brief-1001",
+    "outcome": "recorded",
+    "createdAt": "2026-05-10T08:01:00Z"
+  },
+  {
+    "eventId": "audit-002",
+    "clientId": "orbit-studio",
+    "actor": "lead",
+    "action": "approval_recorded",
+    "target": "approval-002",
+    "outcome": "allowed",
+    "createdAt": "2026-05-10T09:10:00Z"
+  },
+  {
+    "eventId": "audit-003",
+    "clientId": "northstar-brand",
+    "actor": "system",
+    "action": "plan_boundary_checked",
+    "target": "brief-2001",
+    "outcome": "blocked",
+    "createdAt": "2026-05-10T10:01:00Z"
+  }
+]

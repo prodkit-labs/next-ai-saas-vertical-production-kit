@@ -1,0 +1,23 @@
+[
+  {
+    "adapterId": "local-fast",
+    "label": "Local Fast Draft",
+    "mode": "primary",
+    "unitCost": 12,
+    "supports": ["strategy", "creative", "technical"]
+  },
+  {
+    "adapterId": "local-careful",
+    "label": "Local Careful Review",
+    "mode": "primary",
+    "unitCost": 24,
+    "supports": ["strategy", "technical"]
+  },
+  {
+    "adapterId": "local-fallback",
+    "label": "Local Fallback Draft",
+    "mode": "fallback",
+    "unitCost": 8,
+    "supports": ["strategy", "creative", "technical"]
+  }
+]

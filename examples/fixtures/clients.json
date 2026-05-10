@@ -1,0 +1,20 @@
+[
+  {
+    "clientId": "orbit-studio",
+    "name": "Orbit Studio",
+    "plan": "team",
+    "seatLimit": 8,
+    "activeSeats": 5,
+    "monthlyUnitLimit": 1200,
+    "approvalUnitThreshold": 80
+  },
+  {
+    "clientId": "northstar-brand",
+    "name": "Northstar Brand",
+    "plan": "starter",
+    "seatLimit": 3,
+    "activeSeats": 2,
+    "monthlyUnitLimit": 320,
+    "approvalUnitThreshold": 40
+  }
+]
