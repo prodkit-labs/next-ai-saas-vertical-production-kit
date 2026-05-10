@@ -3,7 +3,9 @@ import test from "node:test";
 
 import {
   buildClientReport,
+  listAuditEvents,
   summarizeApprovals,
+  summarizeAuditEvents,
   summarizeUsage,
 } from "../src/index.mjs";
 
@@ -33,4 +35,13 @@ test("client report includes each client without mixing project counts", async (
 
   assert.equal(byClient["orbit-studio"].projects, 2);
   assert.equal(byClient["northstar-brand"].projects, 1);
+});
+
+test("audit events are readable by client", async () => {
+  const events = await listAuditEvents("northstar-brand");
+  const summary = await summarizeAuditEvents("northstar-brand");
+
+  assert.equal(events.length, 1);
+  assert.equal(events[0].target, "brief-2001");
+  assert.equal(summary.blocked, 1);
 });
